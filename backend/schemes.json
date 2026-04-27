@@ -1,0 +1,301 @@
+[
+  {
+    "name": "PM Awas Yojana",
+    "type": "Central",
+    "category": "Housing",
+    "income": "<200000",
+    "summary": "Provides affordable housing to economically weaker sections with financial assistance for construction or purchase of houses including basic facilities.",
+    "documents": ["Aadhaar Card", "Income Certificate"],
+    "link": "https://pmaymis.gov.in/"
+  },
+  {
+    "name": "Ayushman Bharat",
+    "type": "Central",
+    "category": "Health",
+    "income": "<200000",
+    "summary": "Provides free health insurance up to ₹5 lakh per family for hospitalization and major treatments.",
+    "documents": ["Aadhaar Card", "Ration Card"],
+    "link": "https://pmjay.gov.in/"
+  },
+  {
+    "name": "PM Kisan",
+    "type": "Central",
+    "category": "Farmers",
+    "summary": "Provides ₹6000 per year to farmers in three installments for agricultural needs.",
+    "documents": ["Aadhaar Card", "Land Records"],
+    "link": "https://pmkisan.gov.in/"
+  },
+  {
+    "name": "MGNREGA",
+    "type": "Central",
+    "category": "Employment",
+    "summary": "Guarantees 100 days of wage employment annually to rural households.",
+    "documents": ["Aadhaar Card", "Job Card"],
+    "link": "https://nrega.nic.in/"
+  },
+  {
+    "name": "Ujjwala Yojana",
+    "type": "Central",
+    "category": "Women",
+    "summary": "Provides LPG gas connections to poor households for clean cooking.",
+    "documents": ["Aadhaar Card"],
+    "link": "https://pmuy.gov.in/"
+  },
+
+  {
+    "name": "Jan Dhan Yojana",
+    "type": "Central",
+    "category": "Banking",
+    "summary": "Ensures access to bank accounts and financial services.",
+    "documents": ["Aadhaar Card"],
+    "link": "https://pmjdy.gov.in/"
+  },
+  {
+    "name": "Mudra Loan",
+    "type": "Central",
+    "category": "Business",
+    "summary": "Provides loans to small businesses up to ₹10 lakh.",
+    "documents": ["PAN Card"],
+    "link": "https://mudra.org.in/"
+  },
+  {
+    "name": "Startup India",
+    "type": "Central",
+    "category": "Business",
+    "summary": "Supports startups through funding and policy benefits.",
+    "documents": ["Business Registration"],
+    "link": "https://startupindia.gov.in/"
+  },
+  {
+    "name": "Skill India",
+    "type": "Central",
+    "category": "Youth",
+    "summary": "Provides skill training programs to youth.",
+    "documents": ["Aadhaar Card"],
+    "link": "https://skillindia.gov.in/"
+  },
+  {
+    "name": "Stand Up India",
+    "type": "Central",
+    "category": "Entrepreneur",
+    "summary": "Provides loans to SC/ST and women entrepreneurs.",
+    "documents": ["Aadhaar Card"],
+    "link": "https://standupmitra.in/"
+  },
+
+  {
+    "name": "Atal Pension Yojana",
+    "type": "Central",
+    "category": "Pension",
+    "summary": "Provides pension after retirement for unorganized sector workers.",
+    "documents": ["Aadhaar Card"],
+    "link": "https://npscra.nsdl.co.in/"
+  },
+  {
+    "name": "PMJJBY",
+    "type": "Central",
+    "category": "Insurance",
+    "summary": "Life insurance scheme providing ₹2 lakh coverage.",
+    "documents": ["Bank Account"],
+    "link": "https://jansuraksha.gov.in/"
+  },
+  {
+    "name": "PMSBY",
+    "type": "Central",
+    "category": "Insurance",
+    "summary": "Accident insurance providing ₹2 lakh coverage.",
+    "documents": ["Aadhaar Card"],
+    "link": "https://jansuraksha.gov.in/"
+  },
+  {
+    "name": "NFSA",
+    "type": "Central",
+    "category": "Food",
+    "summary": "Provides subsidized food grains to poor families.",
+    "documents": ["Ration Card"],
+    "link": "https://nfsa.gov.in/"
+  },
+
+  {
+    "name": "Rythu Bandhu",
+    "type": "Telangana",
+    "category": "Farmers",
+    "summary": "Provides financial assistance for agricultural investments.",
+    "documents": ["Land Records"],
+    "link": "https://rythubandhu.telangana.gov.in/"
+  },
+  {
+    "name": "Rythu Bima",
+    "type": "Telangana",
+    "category": "Farmers",
+    "summary": "Provides life insurance to farmers.",
+    "documents": ["Aadhaar Card"],
+    "link": "https://rythubima.telangana.gov.in/"
+  },
+  {
+    "name": "KCR Kit",
+    "type": "Telangana",
+    "category": "Women",
+    "summary": "Supports pregnant women with financial aid.",
+    "documents": ["Health Records"],
+    "link": "https://health.telangana.gov.in/"
+  },
+  {
+    "name": "Aasara Pension",
+    "type": "Telangana",
+    "category": "Pension",
+    "summary": "Provides pensions to vulnerable groups.",
+    "documents": ["Aadhaar Card"],
+    "link": "https://pensions.telangana.gov.in/"
+  },
+  {
+    "name": "Kalyana Lakshmi",
+    "type": "Telangana",
+    "category": "Women",
+    "summary": "Marriage assistance for SC/ST/OBC girls.",
+    "documents": ["Income Certificate"],
+    "link": "https://telanganaepass.cgg.gov.in/"
+  },
+
+  {
+    "name": "Shaadi Mubarak",
+    "type": "Telangana",
+    "category": "Women",
+    "summary": "Marriage assistance for minority girls.",
+    "documents": ["Income Certificate"],
+    "link": "https://telanganaepass.cgg.gov.in/"
+  },
+  {
+    "name": "Mission Bhagiratha",
+    "type": "Telangana",
+    "category": "Water",
+    "summary": "Provides safe drinking water supply.",
+    "documents": ["Address Proof"],
+    "link": "https://missionbhagiratha.telangana.gov.in/"
+  },
+  {
+    "name": "Mission Kakatiya",
+    "type": "Telangana",
+    "category": "Farmers",
+    "summary": "Restores irrigation tanks.",
+    "documents": ["Aadhaar Card"],
+    "link": "https://missionkakatiya.telangana.gov.in/"
+  },
+  {
+    "name": "2BHK Housing",
+    "type": "Telangana",
+    "category": "Housing",
+    "summary": "Provides free housing to poor families.",
+    "documents": ["Income Certificate"],
+    "link": "https://2bhk.telangana.gov.in/"
+  },
+  {
+    "name": "Haritha Haram",
+    "type": "Telangana",
+    "category": "Environment",
+    "summary": "Tree plantation program.",
+    "documents": ["Aadhaar Card"],
+    "link": "https://harithaharam.telangana.gov.in/"
+  },
+
+  {
+    "name": "TS ePass",
+    "type": "Telangana",
+    "category": "Education",
+    "summary": "Provides scholarships to students.",
+    "documents": ["Income Certificate"],
+    "link": "https://telanganaepass.cgg.gov.in/"
+  },
+  {
+    "name": "Fee Reimbursement",
+    "type": "Telangana",
+    "category": "Education",
+    "summary": "Pays tuition fees for students.",
+    "documents": ["Aadhaar Card"],
+    "link": "https://telanganaepass.cgg.gov.in/"
+  },
+  {
+    "name": "TS Arogya Lakshmi",
+    "type": "Telangana",
+    "category": "Health",
+    "summary": "Provides nutrition for pregnant women.",
+    "documents": ["Health Records"],
+    "link": "https://health.telangana.gov.in/"
+  },
+  {
+    "name": "Basthi Dawakhana",
+    "type": "Telangana",
+    "category": "Health",
+    "summary": "Provides free urban healthcare.",
+    "documents": ["Aadhaar Card"],
+    "link": "https://health.telangana.gov.in/"
+  },
+  {
+    "name": "WE Hub",
+    "type": "Telangana",
+    "category": "Women",
+    "summary": "Supports women entrepreneurs.",
+    "documents": ["Business Proof"],
+    "link": "https://wehub.telangana.gov.in/"
+  },
+
+  {
+    "name": "T-Hub",
+    "type": "Telangana",
+    "category": "Startup",
+    "summary": "Startup incubation center.",
+    "documents": ["Startup Details"],
+    "link": "https://t-hub.co/"
+  },
+  {
+    "name": "TS Rice Scheme",
+    "type": "Telangana",
+    "category": "Food",
+    "summary": "Provides subsidized rice.",
+    "documents": ["Ration Card"],
+    "link": "https://civilsupplies.telangana.gov.in/"
+  },
+
+  {
+    "name": "PM SVANidhi",
+    "type": "Central",
+    "category": "Business",
+    "summary": "Provides loans to street vendors.",
+    "documents": ["Aadhaar Card"],
+    "link": "https://pmsvanidhi.mohua.gov.in/"
+  },
+  {
+    "name": "Fasal Bima",
+    "type": "Central",
+    "category": "Farmers",
+    "summary": "Crop insurance scheme.",
+    "documents": ["Land Records"],
+    "link": "https://pmfby.gov.in/"
+  },
+
+  {
+    "name": "Digital India",
+    "type": "Central",
+    "category": "Technology",
+    "summary": "Promotes digital services.",
+    "documents": ["Aadhaar Card"],
+    "link": "https://digitalindia.gov.in/"
+  },
+  {
+    "name": "Swachh Bharat",
+    "type": "Central",
+    "category": "Sanitation",
+    "summary": "Promotes cleanliness and sanitation.",
+    "documents": ["Aadhaar Card"],
+    "link": "https://swachhbharatmission.gov.in/"
+  },
+
+  {
+    "name": "Smart Cities Mission",
+    "type": "Central",
+    "category": "Urban",
+    "summary": "Improves urban infrastructure.",
+    "documents": ["Aadhaar Card"],
+    "link": "https://smartcities.gov.in/"
+  }
+]

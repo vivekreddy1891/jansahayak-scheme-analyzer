@@ -1,0 +1,343 @@
+/* ============================================
+   JanSahayak — Premium Full-Screen UI
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* 🌈 Reset */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 🌍 Body — Full Screen */
+body {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 30px 20px;
+  color: #e0e0e0;
+}
+
+/* 📦 Container — Full Width */
+.container {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  width: 100%;
+  max-width: 900px;
+  padding: 35px 40px;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+/* 🏷 Title */
+.container h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 6px;
+  background: linear-gradient(135deg, #667eea, #a78bfa, #f472b6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: -0.5px;
+}
+
+/* 🌐 Language Selector */
+select {
+  width: 100%;
+  padding: 12px 16px;
+  margin: 6px 0;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.08);
+  color: #e0e0e0;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.3s ease;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%23999' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  cursor: pointer;
+}
+
+select:focus {
+  border-color: #667eea;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.25);
+}
+
+select option {
+  background: #1e1b4b;
+  color: #e0e0e0;
+}
+
+/* 🎤 Voice Button */
+button {
+  width: 100%;
+  padding: 13px 20px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 0.3px;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.35);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* 📢 Status */
+#status {
+  font-size: 13px;
+  margin: 8px 0;
+  color: #a0a0c0;
+  text-align: center;
+  min-height: 18px;
+}
+
+/* 📝 Voice Preview */
+textarea {
+  width: 100%;
+  height: 70px;
+  margin-top: 6px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.06);
+  color: #e0e0e0;
+  resize: none;
+  font-size: 13px;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.3s ease;
+}
+
+textarea:focus {
+  border-color: #667eea;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.25);
+}
+
+textarea::placeholder {
+  color: #777;
+}
+
+/* 📋 Form — Grid Layout */
+form {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 16px;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.08);
+  color: #e0e0e0;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  border-color: #667eea;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.25);
+}
+
+input::placeholder {
+  color: #777;
+}
+
+/* Submit Button — Full Width Across Grid */
+form button[type="submit"] {
+  grid-column: 1 / -1;
+  margin-top: 6px;
+  padding: 14px;
+  font-size: 16px;
+  background: linear-gradient(135deg, #764ba2, #a855f7);
+  border-radius: 14px;
+}
+
+form button[type="submit"]:hover {
+  box-shadow: 0 8px 25px rgba(118, 75, 162, 0.4);
+}
+
+/* 📊 Results Section */
+#result {
+  margin-top: 24px;
+  text-align: left;
+}
+
+#result h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #c4b5fd;
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+/* 📌 Scheme Card */
+.scheme-card {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 18px 20px;
+  border-radius: 16px;
+  margin-bottom: 14px;
+  transition: all 0.3s ease;
+  animation: fadeInUp 0.4s ease forwards;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Hover Effect */
+.scheme-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 35px rgba(102, 126, 234, 0.15);
+  border-color: rgba(102, 126, 234, 0.3);
+}
+
+/* Scheme Title */
+.scheme-card h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #e0d4ff;
+  margin-bottom: 6px;
+  text-align: left;
+}
+
+/* Scheme Description */
+.scheme-card p {
+  font-size: 13px;
+  color: #a0a0c0;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+/* Documents Label */
+.scheme-card b {
+  font-size: 13px;
+  color: #c4b5fd;
+}
+
+/* Docs List */
+.scheme-card ul {
+  margin-top: 4px;
+  margin-bottom: 10px;
+  padding-left: 20px;
+  font-size: 13px;
+  color: #9090b0;
+}
+
+.scheme-card ul li {
+  margin-bottom: 2px;
+}
+
+/* ✅ View & Listen Buttons — GREEN */
+.scheme-card button {
+  width: auto;
+  display: inline-block;
+  margin-right: 10px;
+  margin-top: 8px;
+  padding: 12px 28px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.scheme-card button:hover {
+  background: linear-gradient(135deg, #059669, #047857);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.35);
+}
+
+/* 🔄 Loading State */
+#result p {
+  text-align: center;
+  color: #a0a0c0;
+  font-size: 14px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* 📱 Responsive */
+@media (max-width: 600px) {
+  body {
+    padding: 16px 10px;
+  }
+
+  .container {
+    padding: 24px 20px;
+    border-radius: 18px;
+  }
+
+  .container h1 {
+    font-size: 1.6rem;
+  }
+
+  form {
+    grid-template-columns: 1fr;
+  }
+
+  .scheme-card button {
+    width: 100%;
+    margin-right: 0;
+    text-align: center;
+  }
+}
