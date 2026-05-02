@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JanSahayak — Search History</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .history-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .history-header h1 { margin-bottom: 0; }
+    .back-btn {
+      width: auto !important;
+      padding: 10px 24px !important;
+      font-size: 14px !important;
+      background: linear-gradient(135deg, #667eea, #764ba2) !important;
+      border-radius: 12px;
+      text-decoration: none;
+      color: #fff;
+      display: inline-block;
+    }
+    .clear-btn {
+      width: auto !important;
+      padding: 10px 20px !important;
+      font-size: 13px !important;
+      background: linear-gradient(135deg, #ef4444, #dc2626) !important;
+      border-radius: 12px;
+      border: none;
+      color: #fff;
+      cursor: pointer;
+    }
+    .history-entry {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 16px;
+      margin-bottom: 20px;
+      overflow: hidden;
+      transition: box-shadow 0.2s;
+    }
+    .history-entry:hover { box-shadow: 0 0 0 2px rgba(102,126,234,0.4); }
+    .history-entry-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 20px;
+      background: rgba(255,255,255,0.03);
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+      cursor: pointer;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .history-entry-header:hover { background: rgba(255,255,255,0.07); }
+    .history-timestamp {
+      font-size: 12px;
+      color: #9090b0;
+    }
+    .history-profile-tags {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .tag {
+      padding: 3px 10px;
+      border-radius: 8px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .tag-blue { background: rgba(102,126,234,0.2); color: #667eea; }
+    .tag-green { background: rgba(16,185,129,0.15); color: #10b981; }
+    .tag-purple { background: rgba(168,85,247,0.2); color: #a855f7; }
+    .history-scheme-count {
+      font-size: 13px;
+      color: #a0a0c0;
+      white-space: nowrap;
+    }
+    .history-body {
+      display: none;
+      padding: 16px 20px;
+    }
+    .history-body.open { display: block; }
+    .history-profile-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .history-scheme-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    @media (max-width: 600px) {
+      .history-scheme-list { grid-template-columns: 1fr; }
+    }
+    .mini-scheme-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .mini-scheme-card h4 {
+      font-size: 13px;
+      margin: 0 0 6px 0;
+      color: #e0e0f0;
+    }
+    .mini-scheme-card p {
+      font-size: 12px;
+      color: #9090b0;
+      margin: 0;
+      line-height: 1.5;
+    }
+    .restore-btn {
+      margin-top: 14px;
+      width: auto !important;
+      padding: 8px 20px !important;
+      font-size: 13px !important;
+      background: linear-gradient(135deg, #10b981, #059669) !important;
+      border-radius: 10px;
+    }
+    .empty-state {
+      text-align: center;
+      padding: 60px 20px;
+      color: #6060a0;
+    }
+    .empty-state .empty-icon { font-size: 48px; margin-bottom: 12px; }
+    .chevron { transition: transform 0.2s; display: inline-block; }
+    .chevron.open { transform: rotate(180deg); }
+  </style>
+</head>
+<body>
+  <div class="container" style="max-width: 1000px;">
+    <div class="history-header">
+      <h1>🕘 Search History</h1>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+        <button class="clear-btn" id="clearBtn" onclick="clearHistory()">🗑️ Clear All</button>
+        <a href="index.html" class="back-btn" id="backBtn">← Back</a>
+      </div>
+    </div>
+
+    <div id="historyContainer"></div>
+  </div>
+
+  <script>
+    // Auth check
+    (function() {
+      const user = sessionStorage.getItem('jansahayak_user');
+      if (!user) window.location.href = 'login.html';
+    })();
+
+    function escapeHTML(str) {
+      const div = document.createElement('div');
+      div.textContent = str || '';
+      return div.innerHTML;
+    }
+
+    function formatDate(isoString) {
+      const d = new Date(isoString);
+      return d.toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' })
+        + ' ' + d.toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' });
+    }
+
+    function renderHistory() {
+      const container = document.getElementById('historyContainer');
+      const history = JSON.parse(localStorage.getItem('jansahayak_history') || '[]');
+
+      if (history.length === 0) {
+        container.innerHTML = `
+          <div class="empty-state">
+            <div class="empty-icon">📭</div>
+            <h3>No history yet</h3>
+            <p>Your scheme searches will appear here after you check eligibility.</p>
+            <a href="index.html" class="back-btn" style="display:inline-block;margin-top:16px;">Check Schemes</a>
+          </div>`;
+        document.getElementById('clearBtn').style.display = 'none';
+        return;
+      }
+
+      container.innerHTML = history.map((entry, i) => {
+        const p = entry.profile || {};
+        const schemes = entry.results || [];
+        const lang = entry.lang || 'en-IN';
+        const suffix = lang === 'te-IN' ? '_te' : lang === 'hi-IN' ? '_hi' : '';
+
+        const profileTags = [
+          p.name ? `<span class="tag tag-blue">👤 ${escapeHTML(p.name)}</span>` : '',
+          p.age  ? `<span class="tag tag-green">🎂 ${escapeHTML(String(p.age))}y</span>` : '',
+          p.state ? `<span class="tag tag-purple">📍 ${escapeHTML(p.state)}</span>` : '',
+          p.income ? `<span class="tag tag-green">💰 ₹${Number(p.income).toLocaleString('en-IN')}</span>` : '',
+          p.student === 'yes' ? `<span class="tag tag-blue">🎓 Student</span>` : '',
+          p.farmer === 'yes' ? `<span class="tag tag-green">🌾 Farmer</span>` : '',
+          p.business === 'yes' ? `<span class="tag tag-purple">💼 Business</span>` : '',
+          p.gender ? `<span class="tag tag-blue">${escapeHTML(p.gender)}</span>` : '',
+        ].filter(Boolean).join('');
+
+        const miniCards = schemes.slice(0, 4).map(s => {
+          const name = (suffix && s['name'+suffix]) || s.name;
+          const summary = (suffix && s['summary'+suffix]) || s.summary;
+          return `<div class="mini-scheme-card">
+            <h4>${escapeHTML(name)}</h4>
+            <p>${escapeHTML((summary || '').substring(0, 80))}${(summary||'').length > 80 ? '…' : ''}</p>
+          </div>`;
+        }).join('');
+
+        const moreCount = schemes.length - 4;
+
+        return `
+          <div class="history-entry">
+            <div class="history-entry-header" onclick="toggleEntry(${i})">
+              <div>
+                <div class="history-timestamp">🕐 ${formatDate(entry.timestamp)}</div>
+                <div class="history-profile-tags" style="margin-top:6px;">${profileTags || '<span style="color:#6060a0;font-size:12px;">No profile info</span>'}</div>
+              </div>
+              <div style="display:flex;align-items:center;gap:10px;">
+                <span class="history-scheme-count">📋 ${schemes.length} schemes</span>
+                <span class="chevron" id="chevron-${i}">▼</span>
+              </div>
+            </div>
+            <div class="history-body" id="body-${i}">
+              <div class="history-scheme-list">
+                ${miniCards}
+              </div>
+              ${moreCount > 0 ? `<p style="text-align:center;color:#6060a0;font-size:12px;margin-top:10px;">+${moreCount} more schemes</p>` : ''}
+              <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;">
+                <button class="restore-btn" onclick="restoreAndView(${i})">📂 View All ${schemes.length} Schemes</button>
+              </div>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    function toggleEntry(i) {
+      const body = document.getElementById('body-' + i);
+      const chevron = document.getElementById('chevron-' + i);
+      body.classList.toggle('open');
+      chevron.classList.toggle('open');
+    }
+
+    function restoreAndView(i) {
+      const history = JSON.parse(localStorage.getItem('jansahayak_history') || '[]');
+      const entry = history[i];
+      if (!entry) return;
+      sessionStorage.setItem('jansahayak_results', JSON.stringify(entry.results));
+      sessionStorage.setItem('jansahayak_lang', entry.lang || 'en-IN');
+      window.location.href = 'results.html';
+    }
+
+    function clearHistory() {
+      if (confirm('Clear all search history?')) {
+        localStorage.removeItem('jansahayak_history');
+        renderHistory();
+      }
+    }
+
+    renderHistory();
+  </script>
+</body>
+</html>

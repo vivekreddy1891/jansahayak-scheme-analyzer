@@ -1,301 +1,1534 @@
 [
   {
     "name": "PM Awas Yojana",
+    "name_te": "పీఎం ఆవాస్ యోజన",
+    "name_hi": "पीएम आवास योजना",
     "type": "Central",
     "category": "Housing",
     "income": "<200000",
     "summary": "Provides affordable housing to economically weaker sections with financial assistance for construction or purchase of houses including basic facilities.",
-    "documents": ["Aadhaar Card", "Income Certificate"],
+    "summary_te": "ఆర్థికంగా బలహీన వర్గాలకు ఇళ్ల నిర్మాణం లేదా కొనుగోలుకు ఆర్థిక సహాయంతో సరసమైన గృహాలను అందిస్తుంది.",
+    "summary_hi": "आर्थिक रूप से कमजोर वर्गों को घर निर्माण या खरीद के लिए वित्तीय सहायता के साथ किफायती आवास प्रदान करता है।",
+    "documents": [
+      "Aadhaar Card",
+      "Income Certificate"
+    ],
     "link": "https://pmaymis.gov.in/"
   },
   {
     "name": "Ayushman Bharat",
+    "name_te": "ఆయుష్మాన్ భారత్",
+    "name_hi": "आयुष्मान भारत",
     "type": "Central",
     "category": "Health",
     "income": "<200000",
     "summary": "Provides free health insurance up to ₹5 lakh per family for hospitalization and major treatments.",
-    "documents": ["Aadhaar Card", "Ration Card"],
+    "summary_te": "ఆసుపత్రి చేరిక మరియు ప్రధాన చికిత్సల కోసం కుటుంబానికి ₹5 లక్షల వరకు ఉచిత ఆరోగ్య బీమా అందిస్తుంది.",
+    "summary_hi": "अस्पताल में भर्ती और प्रमुख उपचारों के लिए प्रति परिवार ₹5 लाख तक का मुफ्त स्वास्थ्य बीमा प्रदान करता है।",
+    "documents": [
+      "Aadhaar Card",
+      "Ration Card"
+    ],
     "link": "https://pmjay.gov.in/"
   },
   {
     "name": "PM Kisan",
+    "name_te": "పీఎం కిసాన్",
+    "name_hi": "पीएम किसान",
     "type": "Central",
     "category": "Farmers",
     "summary": "Provides ₹6000 per year to farmers in three installments for agricultural needs.",
-    "documents": ["Aadhaar Card", "Land Records"],
+    "summary_te": "వ్యవసాయ అవసరాల కోసం రైతులకు మూడు వాయిదాల్లో సంవత్సరానికి ₹6000 అందిస్తుంది.",
+    "summary_hi": "कृषि जरूरतों के लिए किसानों को तीन किश्तों में प्रति वर्ष ₹6000 प्रदान करता है।",
+    "documents": [
+      "Aadhaar Card",
+      "Land Records"
+    ],
     "link": "https://pmkisan.gov.in/"
   },
   {
     "name": "MGNREGA",
+    "name_te": "మహాత్మా గాంధీ జాతీయ గ్రామీణ ఉపాధి హామీ పథకం",
+    "name_hi": "मनरेगा",
     "type": "Central",
     "category": "Employment",
     "summary": "Guarantees 100 days of wage employment annually to rural households.",
-    "documents": ["Aadhaar Card", "Job Card"],
+    "summary_te": "గ్రామీణ కుటుంబాలకు సంవత్సరానికి 100 రోజుల వేతన ఉపాధిని హామీ ఇస్తుంది.",
+    "summary_hi": "ग्रामीण परिवारों को प्रतिवर्ष 100 दिनों के वेतन रोजगार की गारंटी देता है।",
+    "documents": [
+      "Aadhaar Card",
+      "Job Card"
+    ],
     "link": "https://nrega.nic.in/"
   },
   {
     "name": "Ujjwala Yojana",
+    "name_te": "ఉజ్జ్వల యోజన",
+    "name_hi": "उज्ज्वला योजना",
     "type": "Central",
     "category": "Women",
     "summary": "Provides LPG gas connections to poor households for clean cooking.",
-    "documents": ["Aadhaar Card"],
+    "summary_te": "స్వచ్ఛమైన వంట కోసం పేద కుటుంబాలకు LPG గ్యాస్ కనెక్షన్లు అందిస్తుంది.",
+    "summary_hi": "स्वच्छ खाना पकाने के लिए गरीब परिवारों को एलपीजी गैस कनेक्शन प्रदान करता है।",
+    "documents": [
+      "Aadhaar Card"
+    ],
     "link": "https://pmuy.gov.in/"
   },
-
   {
     "name": "Jan Dhan Yojana",
+    "name_te": "జన్ ధన్ యోజన",
+    "name_hi": "जन धन योजना",
     "type": "Central",
     "category": "Banking",
     "summary": "Ensures access to bank accounts and financial services.",
-    "documents": ["Aadhaar Card"],
+    "summary_te": "బ్యాంక్ ఖాతాలు మరియు ఆర్థిక సేవలకు ప్రాప్యతను నిర్ధారిస్తుంది.",
+    "summary_hi": "बैंक खातों और वित्तीय सेवाओं तक पहुंच सुनिश्चित करता है।",
+    "documents": [
+      "Aadhaar Card"
+    ],
     "link": "https://pmjdy.gov.in/"
   },
   {
     "name": "Mudra Loan",
+    "name_te": "ముద్ర రుణం",
+    "name_hi": "मुद्रा लोन",
     "type": "Central",
     "category": "Business",
     "summary": "Provides loans to small businesses up to ₹10 lakh.",
-    "documents": ["PAN Card"],
+    "summary_te": "చిన్న వ్యాపారాలకు ₹10 లక్షల వరకు రుణాలు అందిస్తుంది.",
+    "summary_hi": "छोटे व्यवसायों को ₹10 लाख तक का ऋण प्रदान करता है।",
+    "documents": [
+      "PAN Card"
+    ],
     "link": "https://mudra.org.in/"
   },
   {
     "name": "Startup India",
+    "name_te": "స్టార్టప్ ఇండియా",
+    "name_hi": "स्टार्टअप इंडिया",
     "type": "Central",
     "category": "Business",
     "summary": "Supports startups through funding and policy benefits.",
-    "documents": ["Business Registration"],
+    "summary_te": "నిధులు మరియు విధాన ప్రయోజనాల ద్వారా స్టార్టప్‌లకు మద్దతు ఇస్తుంది.",
+    "summary_hi": "फंडिंग और नीतिगत लाभों के माध्यम से स्टार्टअप का समर्थन करता है।",
+    "documents": [
+      "Business Registration"
+    ],
     "link": "https://startupindia.gov.in/"
   },
   {
     "name": "Skill India",
+    "name_te": "స్కిల్ ఇండియా",
+    "name_hi": "स्किल इंडिया",
     "type": "Central",
     "category": "Youth",
     "summary": "Provides skill training programs to youth.",
-    "documents": ["Aadhaar Card"],
+    "summary_te": "యువతకు నైపుణ్య శిక్షణ కార్యక్రమాలను అందిస్తుంది.",
+    "summary_hi": "युवाओं को कौशल प्रशिक्षण कार्यक्रम प्रदान करता है।",
+    "documents": [
+      "Aadhaar Card"
+    ],
     "link": "https://skillindia.gov.in/"
   },
   {
     "name": "Stand Up India",
+    "name_te": "స్టాండ్ అప్ ఇండియా",
+    "name_hi": "स्टैंड अप इंडिया",
     "type": "Central",
     "category": "Entrepreneur",
     "summary": "Provides loans to SC/ST and women entrepreneurs.",
-    "documents": ["Aadhaar Card"],
+    "summary_te": "SC/ST మరియు మహిళా వ్యవసాయదారులకు రుణాలు అందిస్తుంది.",
+    "summary_hi": "SC/ST और महिला उद्यमियों को ऋण प्रदान करता है।",
+    "documents": [
+      "Aadhaar Card"
+    ],
     "link": "https://standupmitra.in/"
   },
-
   {
     "name": "Atal Pension Yojana",
+    "name_te": "అటల్ పెన్షన్ యోజన",
+    "name_hi": "अटल पेंशन योजना",
     "type": "Central",
     "category": "Pension",
     "summary": "Provides pension after retirement for unorganized sector workers.",
-    "documents": ["Aadhaar Card"],
+    "summary_te": "అసంఘటిత రంగ కార్మికులకు పదవీ విరమణ తర్వాత పెన్షన్ అందిస్తుంది.",
+    "summary_hi": "असंगठित क्षेत्र के श्रमिकों को सेवानिवृत्ति के बाद पेंशन प्रदान करता है।",
+    "documents": [
+      "Aadhaar Card"
+    ],
     "link": "https://npscra.nsdl.co.in/"
   },
   {
     "name": "PMJJBY",
+    "name_te": "పీఎం జీవన్ జ్యోతి బీమా యోజన",
+    "name_hi": "पीएम जीवन ज्योति बीमा योजना",
     "type": "Central",
     "category": "Insurance",
     "summary": "Life insurance scheme providing ₹2 lakh coverage.",
-    "documents": ["Bank Account"],
+    "summary_te": "₹2 లక్షల కవరేజ్ అందించే జీవిత బీమా పథకం.",
+    "summary_hi": "₹2 लाख का कवरेज प्रदान करने वाली जीवन बीमा योजना।",
+    "documents": [
+      "Bank Account"
+    ],
     "link": "https://jansuraksha.gov.in/"
   },
   {
     "name": "PMSBY",
+    "name_te": "పీఎం సురక్ష బీమా యోజన",
+    "name_hi": "पीएम सुरक्षा बीमा योजना",
     "type": "Central",
     "category": "Insurance",
     "summary": "Accident insurance providing ₹2 lakh coverage.",
-    "documents": ["Aadhaar Card"],
+    "summary_te": "₹2 లక్షల కవరేజ్ అందించే ప్రమాద బీమా.",
+    "summary_hi": "₹2 लाख का कवरेज प्रदान करने वाला दुर्घटना बीमा।",
+    "documents": [
+      "Aadhaar Card"
+    ],
     "link": "https://jansuraksha.gov.in/"
   },
   {
     "name": "NFSA",
+    "name_te": "జాతీయ ఆహార భద్రతా చట్టం",
+    "name_hi": "राष्ट्रीय खाद्य सुरक्षा अधिनियम",
     "type": "Central",
     "category": "Food",
     "summary": "Provides subsidized food grains to poor families.",
-    "documents": ["Ration Card"],
+    "summary_te": "పేద కుటుంబాలకు సబ్సిడీ ఆహార ధాన్యాలను అందిస్తుంది.",
+    "summary_hi": "गरीब परिवारों को सब्सिडी वाले खाद्यान्न प्रदान करता है।",
+    "documents": [
+      "Ration Card"
+    ],
     "link": "https://nfsa.gov.in/"
   },
-
   {
     "name": "Rythu Bandhu",
+    "name_te": "రైతు బంధు",
+    "name_hi": "रायथु बंधु",
     "type": "Telangana",
     "category": "Farmers",
     "summary": "Provides financial assistance for agricultural investments.",
-    "documents": ["Land Records"],
+    "summary_te": "వ్యవసాయ పెట్టుబడుల కోసం ఆర్థిక సహాయం అందిస్తుంది.",
+    "summary_hi": "कृषि निवेश के लिए वित्तीय सहायता प्रदान करता है।",
+    "documents": [
+      "Land Records"
+    ],
     "link": "https://rythubandhu.telangana.gov.in/"
   },
   {
     "name": "Rythu Bima",
+    "name_te": "రైతు బీమా",
+    "name_hi": "रायथु बीमा",
     "type": "Telangana",
     "category": "Farmers",
     "summary": "Provides life insurance to farmers.",
-    "documents": ["Aadhaar Card"],
+    "summary_te": "రైతులకు జీవిత బీమా అందిస్తుంది.",
+    "summary_hi": "किसानों को जीवन बीमा प्रदान करता है।",
+    "documents": [
+      "Aadhaar Card"
+    ],
     "link": "https://rythubima.telangana.gov.in/"
   },
   {
     "name": "KCR Kit",
+    "name_te": "కేసీఆర్ కిట్",
+    "name_hi": "केसीआर किट",
     "type": "Telangana",
     "category": "Women",
     "summary": "Supports pregnant women with financial aid.",
-    "documents": ["Health Records"],
+    "summary_te": "గర్భిణీ స్త్రీలకు ఆర్థిక సహాయం అందిస్తుంది.",
+    "summary_hi": "गर्भवती महिलाओं को वित्तीय सहायता प्रदान करता है।",
+    "documents": [
+      "Health Records"
+    ],
     "link": "https://health.telangana.gov.in/"
   },
   {
     "name": "Aasara Pension",
+    "name_te": "ఆసరా పెన్షన్",
+    "name_hi": "आसरा पेंशन",
     "type": "Telangana",
     "category": "Pension",
     "summary": "Provides pensions to vulnerable groups.",
-    "documents": ["Aadhaar Card"],
+    "summary_te": "బలహీన వర్గాలకు పెన్షన్లు అందిస్తుంది.",
+    "summary_hi": "कमजोर वर्गों को पेंशन प्रदान करता है।",
+    "documents": [
+      "Aadhaar Card"
+    ],
     "link": "https://pensions.telangana.gov.in/"
   },
   {
     "name": "Kalyana Lakshmi",
+    "name_te": "కల్యాణ లక్ష్మి",
+    "name_hi": "कल्याण लक्ष्मी",
     "type": "Telangana",
     "category": "Women",
     "summary": "Marriage assistance for SC/ST/OBC girls.",
-    "documents": ["Income Certificate"],
+    "summary_te": "SC/ST/OBC బాలికలకు వివాహ సహాయం.",
+    "summary_hi": "SC/ST/OBC लड़कियों के लिए विवाह सहायता।",
+    "documents": [
+      "Income Certificate"
+    ],
     "link": "https://telanganaepass.cgg.gov.in/"
   },
-
   {
     "name": "Shaadi Mubarak",
+    "name_te": "షాదీ ముబారక్",
+    "name_hi": "शादी मुबारक",
     "type": "Telangana",
     "category": "Women",
     "summary": "Marriage assistance for minority girls.",
-    "documents": ["Income Certificate"],
+    "summary_te": "మైనారిటీ బాలికలకు వివాహ సహాయం.",
+    "summary_hi": "अल्पसंख्यक लड़कियों के लिए विवाह सहायता।",
+    "documents": [
+      "Income Certificate"
+    ],
     "link": "https://telanganaepass.cgg.gov.in/"
   },
   {
     "name": "Mission Bhagiratha",
+    "name_te": "మిషన్ భగీరథ",
+    "name_hi": "मिशन भगीरथ",
     "type": "Telangana",
     "category": "Water",
     "summary": "Provides safe drinking water supply.",
-    "documents": ["Address Proof"],
+    "summary_te": "సురక్షితమైన తాగునీటి సరఫరాను అందిస్తుంది.",
+    "summary_hi": "सुरक्षित पेयजल आपूर्ति प्रदान करता है।",
+    "documents": [
+      "Address Proof"
+    ],
     "link": "https://missionbhagiratha.telangana.gov.in/"
   },
   {
     "name": "Mission Kakatiya",
+    "name_te": "మిషన్ కాకతీయ",
+    "name_hi": "मिशन काकतीय",
     "type": "Telangana",
     "category": "Farmers",
     "summary": "Restores irrigation tanks.",
-    "documents": ["Aadhaar Card"],
+    "summary_te": "నీటిపారుదల చెరువులను పునరుద్ధరిస్తుంది.",
+    "summary_hi": "सिंचाई तालाबों को पुनर्स्थापित करता है।",
+    "documents": [
+      "Aadhaar Card"
+    ],
     "link": "https://missionkakatiya.telangana.gov.in/"
   },
   {
     "name": "2BHK Housing",
+    "name_te": "2BHK గృహ నిర్మాణం",
+    "name_hi": "2BHK आवास",
     "type": "Telangana",
     "category": "Housing",
     "summary": "Provides free housing to poor families.",
-    "documents": ["Income Certificate"],
+    "summary_te": "పేద కుటుంబాలకు ఉచిత గృహాలను అందిస్తుంది.",
+    "summary_hi": "गरीब परिवारों को मुफ्त आवास प्रदान करता है।",
+    "documents": [
+      "Income Certificate"
+    ],
     "link": "https://2bhk.telangana.gov.in/"
   },
   {
     "name": "Haritha Haram",
+    "name_te": "హరిత హారం",
+    "name_hi": "हरित हारम",
     "type": "Telangana",
     "category": "Environment",
     "summary": "Tree plantation program.",
-    "documents": ["Aadhaar Card"],
+    "summary_te": "వృక్షారోపణ కార్యక్రమం.",
+    "summary_hi": "वृक्षारोपण कार्यक्रम।",
+    "documents": [
+      "Aadhaar Card"
+    ],
     "link": "https://harithaharam.telangana.gov.in/"
   },
-
   {
     "name": "TS ePass",
+    "name_te": "టీఎస్ ఈపాస్",
+    "name_hi": "टीएस ईपास",
     "type": "Telangana",
     "category": "Education",
     "summary": "Provides scholarships to students.",
-    "documents": ["Income Certificate"],
+    "summary_te": "విద్యార్థులకు స్కాలర్‌షిప్‌లు అందిస్తుంది.",
+    "summary_hi": "छात्रों को छात्रवृत्ति प्रदान करता है।",
+    "documents": [
+      "Income Certificate"
+    ],
     "link": "https://telanganaepass.cgg.gov.in/"
   },
   {
     "name": "Fee Reimbursement",
+    "name_te": "ఫీజు రీయింబర్స్‌మెంట్",
+    "name_hi": "फीस प्रतिपूर्ति",
     "type": "Telangana",
     "category": "Education",
     "summary": "Pays tuition fees for students.",
-    "documents": ["Aadhaar Card"],
+    "summary_te": "విద్యార్థుల ట్యూషన్ ఫీజులను చెల్లిస్తుంది.",
+    "summary_hi": "छात्रों की ट्यूशन फीस का भुगतान करता है।",
+    "documents": [
+      "Aadhaar Card"
+    ],
     "link": "https://telanganaepass.cgg.gov.in/"
   },
   {
     "name": "TS Arogya Lakshmi",
+    "name_te": "టీఎస్ ఆరోగ్య లక్ష్మి",
+    "name_hi": "टीएस आरोग्य लक्ष्मी",
     "type": "Telangana",
     "category": "Health",
     "summary": "Provides nutrition for pregnant women.",
-    "documents": ["Health Records"],
+    "summary_te": "గర్భిణీ స్త్రీలకు పోషణ అందిస్తుంది.",
+    "summary_hi": "गर्भवती महिलाओं को पोषण प्रदान करता है।",
+    "documents": [
+      "Health Records"
+    ],
     "link": "https://health.telangana.gov.in/"
   },
   {
     "name": "Basthi Dawakhana",
+    "name_te": "బస్తీ దవాఖానా",
+    "name_hi": "बस्ती दवाखाना",
     "type": "Telangana",
     "category": "Health",
     "summary": "Provides free urban healthcare.",
-    "documents": ["Aadhaar Card"],
+    "summary_te": "ఉచిత పట్టణ ఆరోగ్య సేవలను అందిస్తుంది.",
+    "summary_hi": "मुफ्त शहरी स्वास्थ्य सेवा प्रदान करता है।",
+    "documents": [
+      "Aadhaar Card"
+    ],
     "link": "https://health.telangana.gov.in/"
   },
   {
     "name": "WE Hub",
+    "name_te": "WE హబ్",
+    "name_hi": "WE हब",
     "type": "Telangana",
     "category": "Women",
     "summary": "Supports women entrepreneurs.",
-    "documents": ["Business Proof"],
+    "summary_te": "మహిళా వ్యవసాయదారులకు మద్దతు ఇస్తుంది.",
+    "summary_hi": "महिला उद्यमियों का समर्थन करता है।",
+    "documents": [
+      "Business Proof"
+    ],
     "link": "https://wehub.telangana.gov.in/"
   },
-
   {
     "name": "T-Hub",
+    "name_te": "టీ-హబ్",
+    "name_hi": "टी-हब",
     "type": "Telangana",
     "category": "Startup",
     "summary": "Startup incubation center.",
-    "documents": ["Startup Details"],
+    "summary_te": "స్టార్టప్ ఇంక్యుబేషన్ కేంద్రం.",
+    "summary_hi": "स्टार्टअप इन्क्यूबेशन केंद्र।",
+    "documents": [
+      "Startup Details"
+    ],
     "link": "https://t-hub.co/"
   },
   {
     "name": "TS Rice Scheme",
+    "name_te": "టీఎస్ బియ్యం పథకం",
+    "name_hi": "टीएस चावल योजना",
     "type": "Telangana",
     "category": "Food",
     "summary": "Provides subsidized rice.",
-    "documents": ["Ration Card"],
+    "summary_te": "సబ్సిడీ బియ్యం అందిస్తుంది.",
+    "summary_hi": "सब्सिडी वाले चावल प्रदान करता है।",
+    "documents": [
+      "Ration Card"
+    ],
     "link": "https://civilsupplies.telangana.gov.in/"
   },
-
   {
     "name": "PM SVANidhi",
+    "name_te": "పీఎం స్వానిధి",
+    "name_hi": "पीएम स्वानिधि",
     "type": "Central",
     "category": "Business",
     "summary": "Provides loans to street vendors.",
-    "documents": ["Aadhaar Card"],
+    "summary_te": "వీధి విక్రేతలకు రుణాలు అందిస్తుంది.",
+    "summary_hi": "रेहड़ी-पटरी वालों को ऋण प्रदान करता है।",
+    "documents": [
+      "Aadhaar Card"
+    ],
     "link": "https://pmsvanidhi.mohua.gov.in/"
   },
   {
     "name": "Fasal Bima",
+    "name_te": "ఫసల్ బీమా",
+    "name_hi": "फसल बीमा",
     "type": "Central",
     "category": "Farmers",
     "summary": "Crop insurance scheme.",
-    "documents": ["Land Records"],
+    "summary_te": "పంట బీమా పథకం.",
+    "summary_hi": "फसल बीमा योजना।",
+    "documents": [
+      "Land Records"
+    ],
     "link": "https://pmfby.gov.in/"
   },
-
   {
     "name": "Digital India",
+    "name_te": "డిజిటల్ ఇండియా",
+    "name_hi": "डिजिटल इंडिया",
     "type": "Central",
     "category": "Technology",
     "summary": "Promotes digital services.",
-    "documents": ["Aadhaar Card"],
+    "summary_te": "డిజిటల్ సేవలను ప్రోత్సహిస్తుంది.",
+    "summary_hi": "डिजिटल सेवाओं को बढ़ावा देता है।",
+    "documents": [
+      "Aadhaar Card"
+    ],
     "link": "https://digitalindia.gov.in/"
   },
   {
     "name": "Swachh Bharat",
+    "name_te": "స్వచ్ఛ భారత్",
+    "name_hi": "स्वच्छ भारत",
     "type": "Central",
     "category": "Sanitation",
     "summary": "Promotes cleanliness and sanitation.",
-    "documents": ["Aadhaar Card"],
+    "summary_te": "శుభ్రత మరియు పారిశుద్ధ్యాన్ని ప్రోత్సహిస్తుంది.",
+    "summary_hi": "स्वच्छता और साफ-सफाई को बढ़ावा देता है।",
+    "documents": [
+      "Aadhaar Card"
+    ],
     "link": "https://swachhbharatmission.gov.in/"
   },
-
   {
     "name": "Smart Cities Mission",
+    "name_te": "స్మార్ట్ సిటీస్ మిషన్",
+    "name_hi": "स्मार्ट सिटी मिशन",
     "type": "Central",
     "category": "Urban",
     "summary": "Improves urban infrastructure.",
-    "documents": ["Aadhaar Card"],
+    "summary_te": "పట్టణ మౌలిక సదుపాయాలను మెరుగుపరుస్తుంది.",
+    "summary_hi": "शहरी बुनियादी ढांचे में सुधार करता है।",
+    "documents": [
+      "Aadhaar Card"
+    ],
     "link": "https://smartcities.gov.in/"
+  },
+  {
+    "name": "PM Matsya Yojana",
+    "name_te": "పీఎం మత్స్య యోజన",
+    "name_hi": "पीएम मत्स्य योजना",
+    "type": "Central",
+    "category": "Fisheries",
+    "summary": "Provides financial assistance to fisher communities.",
+    "summary_te": "చేపల పెట్టికూడం సమాజానికి ఆర్థిక సహాయం అందిస్తుంది.",
+    "summary_hi": "मछली पकड़ने वाले समुदायों को वित्तीय सहायता प्रदान करता है।",
+    "documents": [
+      "Aadhaar Card",
+      "Fishing License"
+    ],
+    "link": "https://pmmatsyayojana.gov.in/"
+  },
+  {
+    "name": "Pradhan Mantri Yashasvi",
+    "name_te": "ప్రధాన మంత్రి యశస్వి",
+    "name_hi": "प्रधानमंत्री यशस्वी",
+    "type": "Central",
+    "category": "Education",
+    "income": "<600000",
+    "summary": "Scholarship for SC/ST youth pursuing higher education.",
+    "summary_te": "అధిక శిక్షణ చేస్తున్న SC/ST యువకులకు స్కాలర్‌షిప్.",
+    "summary_hi": "उच्च शिक्षा प्राप्त करने वाले SC/ST युवाओं के लिए छात्रवृत्ति।",
+    "documents": [
+      "Income Certificate",
+      "Caste Certificate"
+    ],
+    "link": "https://yashasvi.neglected-community.gov.in/"
+  },
+  {
+    "name": "PMMVY",
+    "name_te": "ప్రధాన మంత్రి మాతృ వందన యోజన",
+    "name_hi": "प्रधानमंत्री मातृत्व वंदना योजना",
+    "type": "Central",
+    "category": "Women",
+    "summary": "Provides cash transfers to pregnant and lactating women.",
+    "summary_te": "గర్భిణీ మరియు చీమల స్త్రీలకు నగదు బదిలీలు అందిస్తుంది.",
+    "summary_hi": "गर्भवती और स्तनपान कराने वाली महिलाओं को नकद हस्तांतरण प्रदान करता है।",
+    "documents": [
+      "Aadhaar Card",
+      "Health Card"
+    ],
+    "link": "https://wcd.nic.in/pmmvy"
+  },
+  {
+    "name": "Beti Bachao Beti Padhao",
+    "name_te": "బెటి బాచావో బెటి పढావో",
+    "name_hi": "बेटी बचाओ बेटी पढ़ाओ",
+    "type": "Central",
+    "category": "Women",
+    "summary": "Protects girl children and promotes their education.",
+    "summary_te": "బాలికలను రక్షిస్తుంది మరియు వారి విద్యను ప్రోత్సహిస్తుంది.",
+    "summary_hi": "बालिकाओं की रक्षा करता है और उनकी शिक्षा को बढ़ावा देता है।",
+    "documents": [
+      "Birth Certificate"
+    ],
+    "link": "https://wcd.nic.in/bbbp"
+  },
+  {
+    "name": "PMEGP",
+    "name_te": "ప్రధాన మంత్రి ఉపాధి సృష్టి కర్మ యోజన",
+    "name_hi": "प्रधानमंत्री रोजगार सृजन कार्यक्रम",
+    "type": "Central",
+    "category": "Employment",
+    "summary": "Generates self-employment opportunities through business ventures.",
+    "summary_te": "వ్యాపార ప్రయత్నాల ద్వారా స్వరోజగారం సంక్షేమ అవకాశాలను సృష్టిస్తుంది.",
+    "summary_hi": "व्यावसायिक उद्यमों के माध्यम से स्वरोजगार के अवसर पैदा करता है।",
+    "documents": [
+      "PAN Card",
+      "Project Report"
+    ],
+    "link": "https://pmegp.gov.in/"
+  },
+  {
+    "name": "PM Vishwakarma",
+    "name_te": "పీఎం విశ్వకర్మ",
+    "name_hi": "पीएम विश्वकर्मा",
+    "type": "Central",
+    "category": "Artisans",
+    "summary": "Supports traditional artisans with credit and skill upgradation.",
+    "summary_te": "సాంప్రదాయిక కారిగరులకు క్రెడిట్ మరియు నైపుణ్య అభివృద్ధిని సమర్థిస్తుంది.",
+    "summary_hi": "पारंपरिक कारीगरों को क्रेडिट और कौशल उन्नयन का समर्थन करता है।",
+    "documents": [
+      "Aadhaar Card",
+      "Voter ID"
+    ],
+    "link": "https://pmvishwakarma.gov.in/"
+  },
+  {
+    "name": "Pradhan Mantri Korm Yogi Maandhan",
+    "name_te": "ప్రధాన మంత్రి కర్మ యోగీ మాండన్",
+    "name_hi": "प्रधानमंत्री कर्म योगी मानधन",
+    "type": "Central",
+    "category": "Pension",
+    "summary": "Provides pension to unorganized sector workers.",
+    "summary_te": "అసంఘటిత రంగ కార్మికులకు పెన్షన్ అందిస్తుంది.",
+    "summary_hi": "असंगठित क्षेत्र के श्रमिकों को पेंशन प्रदान करता है।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://pmkym.gov.in/"
+  },
+  {
+    "name": "Gruha Jyothi",
+    "name_te": "గృహ జ్యోతి",
+    "name_hi": "ग्रह ज्योति",
+    "type": "Telangana",
+    "category": "Electricity",
+    "summary": "Provides free electricity to domestic consumers.",
+    "summary_te": "గృహ వినియోగదారులకు ఉచిత విద్యుత్ అందిస్తుంది.",
+    "summary_hi": "घरेलू उपभोक्ताओं को मुफ्त बिजली प्रदान करता है।",
+    "documents": [
+      "Address Proof",
+      "Meter Connection"
+    ],
+    "link": "https://www.discoms.gov.in/"
+  },
+  {
+    "name": "Indiramma Housing",
+    "name_te": "ఇందిరమ్మ గృహ నిర్మాణం",
+    "name_hi": "इंदिरा आवास योजना",
+    "type": "Telangana",
+    "category": "Housing",
+    "summary": "Provides houses to homeless families.",
+    "summary_te": "నిరాశ్రయ కుటుంబాలకు ఇళ్లను అందిస్తుంది.",
+    "summary_hi": "बेघर परिवारों को घर प्रदान करता है।",
+    "documents": [
+      "Income Certificate"
+    ],
+    "link": "https://housing.telangana.gov.in/"
+  },
+  {
+    "name": "Indiramma Atmanirbhar",
+    "name_te": "ఇందిరమ్మ ఆత్మనిర్భర",
+    "name_hi": "इंदिरा आत्मनिर्भर कुटुंब योजना",
+    "type": "Telangana",
+    "category": "Livelihood",
+    "summary": "Provides livelihood support to vulnerable families.",
+    "summary_te": "బలహీన కుటుంబాలకు జీవన సహాయం అందిస్తుంది.",
+    "summary_hi": "कमजोर परिवारों को आजीविका सहायता प्रदान करता है।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://iay.telangana.gov.in/"
+  },
+  {
+    "name": "TS Gig Workers Scheme",
+    "name_te": "టీఎస్ గిగ్ కార్మికుల పథకం",
+    "name_hi": "टीएस गिग वर्कर्स योजना",
+    "type": "Telangana",
+    "category": "Employment",
+    "summary": "Social security for gig economy workers.",
+    "summary_te": "గిగ్ ఆర్థిక కార్మికుల కోసం సామాజిక భద్రత.",
+    "summary_hi": "गिग अर्थव्यवस्था के श्रमिकों के लिए सामाजिक सुरक्षा।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://labour.telangana.gov.in/"
+  },
+  {
+    "name": "TS Startup Seed Fund",
+    "name_te": "టీఎస్ స్టార్టప్ సీడ్ ఫండ్",
+    "name_hi": "टीएस स्टार्टअप सीड फंड",
+    "type": "Telangana",
+    "category": "Startup",
+    "summary": "Seed funding for early-stage startups.",
+    "summary_te": "ప్రారంభ దశ స్టార్టప్‌ల కోసం విత్తన నిధులు.",
+    "summary_hi": "शुरुआती चरण के स्टार्टअप्स के लिए बीज निधि।",
+    "documents": [
+      "Business Plan"
+    ],
+    "link": "https://tsssf.tstip.co.in/"
+  },
+  {
+    "name": "TS Entrepreneurship Mission",
+    "name_te": "టీఎస్ ఎంటర్‌ప్రెన్యూర్‌షిప్ మిషన్",
+    "name_hi": "टीएस उद्यमिता मिशन",
+    "type": "Telangana",
+    "category": "Entrepreneur",
+    "summary": "Supports entrepreneurship development.",
+    "summary_te": "వ్యవసాయ సమర్థన అభివృద్ధిని సమర్థిస్తుంది.",
+    "summary_hi": "उद्यमिता विकास का समर्थन करता है।",
+    "documents": [
+      "Business Idea"
+    ],
+    "link": "https://tsem.telangana.gov.in/"
+  },
+  {
+    "name": "TS Vocational Education",
+    "name_te": "టీఎస్ వృత్తిపరమైన విద్య",
+    "name_hi": "टीएस व्यावसायिक शिक्षा",
+    "type": "Telangana",
+    "category": "Education",
+    "summary": "Vocational training programs.",
+    "summary_te": "వృత్తిపరమైన శిక్షణ కార్యక్రమాలు.",
+    "summary_hi": "व्यावसायिक प्रशिक्षण कार्यक्रम।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://dcte.telangana.gov.in/"
+  },
+  {
+    "name": "TS 4T Scheme",
+    "name_te": "టీఎస్ 4టీ పథకం",
+    "name_hi": "टीएस 4टी योजना",
+    "type": "Telangana",
+    "category": "Employment",
+    "summary": "Tax relief scheme for transportation and textile industries.",
+    "summary_te": "రవాణా మరియు వస్త్ర పరిశ్రమల కోసం ఉపసంహార విశ్రాంతి పథకం.",
+    "summary_hi": "परिवहन और वस्त्र उद्योगों के लिए कर राहत योजना।",
+    "documents": [
+      "Business Registration"
+    ],
+    "link": "https://www.telangana.gov.in/"
+  },
+  {
+    "name": "TYAIT",
+    "name_te": "టీఎస్ యూత్ అడ్వాన్సమెంట్ థ్రూ ఇనోవేటివ్ టెక్నాలజీస్",
+    "name_hi": "टीएस यूथ एडवांसमेंट थ्रू इनोवेटिव टेक्नोलॉजीज",
+    "type": "Telangana",
+    "category": "Youth",
+    "summary": "Technology innovation programs for youth.",
+    "summary_te": "యువతకు సాంకేతిక ఆవిష్కరణ కార్యక్రమాలు.",
+    "summary_hi": "युवाओं के लिए प्रौद्योगिकी नवाचार कार्यक्रम।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://www.telangana.gov.in/"
+  },
+  {
+    "name": "Make in India",
+    "name_te": "మేక్ ఇన్ ఇండియా",
+    "name_hi": "मेक इन इंडिया",
+    "type": "Central",
+    "category": "Manufacturing",
+    "summary": "Promotes manufacturing and exports.",
+    "summary_te": "ఉత్పాదన మరియు ఎగుమతులను ప్రోత్సహిస్తుంది.",
+    "summary_hi": "विनिर्माण और निर्यात को बढ़ावा देता है।",
+    "documents": [
+      "Business Registration"
+    ],
+    "link": "https://makeinindia.gov.in/"
+  },
+  {
+    "name": "National Education Mission",
+    "name_te": "జాతీయ విద్య మిషన్",
+    "name_hi": "राष्ट्रीय शिक्षा मिशन",
+    "type": "Central",
+    "category": "Education",
+    "summary": "Improves quality of education.",
+    "summary_te": "విద్య యొక్క గుణాన్ని మెరుగుపరుస్తుంది.",
+    "summary_hi": "शिक्षा की गुणवत्ता में सुधार करता है।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://mhrd.gov.in/"
+  },
+  {
+    "name": "Pradhan Mantri Garib Kalyan Package",
+    "name_te": "ప్రధాన మంత్రి గరీబ కల్యాణ పాకేజీ",
+    "name_hi": "प्रधानमंत्री गरीब कल्याण पैकेज",
+    "type": "Central",
+    "category": "Relief",
+    "summary": "Provides emergency relief to poor families.",
+    "summary_te": "పేద కుటుంబాలకు అత్యవసర సహాయం అందిస్తుంది.",
+    "summary_hi": "गरीब परिवारों को आपातकालीन राहत प्रदान करता है।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://www.india.gov.in/"
+  },
+  {
+    "name": "PM Poshan Abhiyaan",
+    "name_te": "పీఎం పోషణ అభియాన్",
+    "name_hi": "पीएम पोषण अभियान",
+    "type": "Central",
+    "category": "Food",
+    "summary": "Nutritional support for students in schools.",
+    "summary_te": "స్కూల్‌ల్లో విద్యార్థులకు పోషక సమర్థన.",
+    "summary_hi": "स्कूलों में छात्रों के लिए पोषण समर्थन।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://pmposhan.nic.in/"
+  },
+  {
+    "name": "National Career Service",
+    "name_te": "జాతీయ కెరీర్ సేవ",
+    "name_hi": "राष्ट्रीय कैरियर सेवा",
+    "type": "Central",
+    "category": "Employment",
+    "summary": "Job portal for employment opportunities.",
+    "summary_te": "ఉపాధి సంక్షేమ సুయోగాల కోసం ఉద్యోగ పోర్టల్.",
+    "summary_hi": "रोजगार के अवसरों के लिए नौकरी पोर्टल।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://www.ncs.gov.in/"
+  },
+  {
+    "name": "AADHAR Housing Scheme",
+    "name_te": "ఆధార్ హౌసింగ్ స్కీమ్",
+    "name_hi": "आधार हाउसिंग स्कीम",
+    "type": "Central",
+    "category": "Housing",
+    "summary": "Provides housing finance for home buyers.",
+    "summary_te": "ఇల్ల కొనుగోలుదారులకు గృహ ఆర్థిక సహాయం.",
+    "summary_hi": "घर खरीदारों को आवास वित्त प्रदान करता है।",
+    "documents": [
+      "Aadhaar Card",
+      "Income Certificate"
+    ],
+    "link": "https://housing.gov.in/"
+  },
+  {
+    "name": "Pradhan Mantri Suraksha Bima Yojana",
+    "name_te": "ప్రధాన మంత్రి సురక్ష బీమా యోజన",
+    "name_hi": "प्रधानमंत्री सुरक्षा बीमा योजना",
+    "type": "Central",
+    "category": "Insurance",
+    "summary": "Accident and death protection insurance.",
+    "summary_te": "ప్రమాద మరియు మరణ రక్షణ బీమా.",
+    "summary_hi": "दुर्घटना और मृत्यु सुरक्षा बीमा।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://pmsby.gov.in/"
+  },
+  {
+    "name": "Right to Free and Compulsory Education",
+    "name_te": "విద్య యొక్క అధికారం",
+    "name_hi": "शिक्षा का अधिकार",
+    "type": "Central",
+    "category": "Education",
+    "summary": "Free and compulsory education for children.",
+    "summary_te": "బిడ్డలకు ఉచిత మరియు నిర్దిష్ట విద్య.",
+    "summary_hi": "बच्चों के लिए मुफ्त और अनिवार्य शिक्षा।",
+    "documents": [
+      "Birth Certificate"
+    ],
+    "link": "https://mhrd.gov.in/"
+  },
+  {
+    "name": "TS Amma Odi",
+    "name_te": "టీఎస్ అమ్మ ఓడీ",
+    "name_hi": "टीएस अम्मा ओडी",
+    "type": "Telangana",
+    "category": "Food",
+    "summary": "Free meal scheme in government schools.",
+    "summary_te": "ప్రభుత్వ స్కూల్‌ల్లో ఉచిత భోజన పథకం.",
+    "summary_hi": "सरकारी स्कूलों में मुफ्त भोजन योजना।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://school.telangana.gov.in/"
+  },
+  {
+    "name": "TS Urban Employment Scheme",
+    "name_te": "టీఎస్ పట్టణ ఉపాధి పథకం",
+    "name_hi": "टीएस शहरी रोजगार योजना",
+    "type": "Telangana",
+    "category": "Employment",
+    "summary": "Employment for urban poor families.",
+    "summary_te": "పట్టణ పేద కుటుంబాలకు ఉపాధి.",
+    "summary_hi": "शहरी गरीब परिवारों के लिए रोजगार।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://labour.telangana.gov.in/"
+  },
+  {
+    "name": "TS Skill Development",
+    "name_te": "టీఎస్ నైపుణ్య అభివృద్ధి",
+    "name_hi": "टीएस कौशल विकास",
+    "type": "Telangana",
+    "category": "Youth",
+    "summary": "Skill training and job placement programs.",
+    "summary_te": "నైపుణ్య శిక్షణ మరియు ఉద్యోగ ప్లేస్‌మెంట్ కార్యక్రమాలు.",
+    "summary_hi": "कौशल प्रशिक्षण और नौकरी प्लेसमेंट कार्यक्रम।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://www.telangana.gov.in/"
+  },
+  {
+    "name": "TS Rajiv Arogya Scheme",
+    "name_te": "టీఎస్ రాజీవ్ ఆరోగ్య పథకం",
+    "name_hi": "टीएस राजीव आरोग्य योजना",
+    "type": "Telangana",
+    "category": "Health",
+    "summary": "Free healthcare for BPL families.",
+    "summary_te": "BPL కుటుంబాల కోసం ఉచిత ఆరోగ్య సేవ.",
+    "summary_hi": "बीपीएल परिवारों के लिए मुफ्त स्वास्थ्य सेवा।",
+    "documents": [
+      "BPL Card"
+    ],
+    "link": "https://health.telangana.gov.in/"
+  },
+  {
+    "name": "Telangana Agriculture Subsidy",
+    "name_te": "తెలంగాణ వ్యవసాయ సబ్సిడీ",
+    "name_hi": "तेलंगाना कृषि अनुदान",
+    "type": "Telangana",
+    "category": "Farmers",
+    "summary": "Subsidized farm inputs and equipment.",
+    "summary_te": "సబ్సిడీ కర్ష ఇన్‌పుట్‌లు మరియు సామగ్రి.",
+    "summary_hi": "सब्सिडी वाली कृषि इनपुट और उपकरण।",
+    "documents": [
+      "Land Records"
+    ],
+    "link": "https://agriculture.telangana.gov.in/"
+  },
+  {
+    "name": "TS Water Grid",
+    "name_te": "టీఎస్ వాటర్ గ్రిడ్",
+    "name_hi": "टीएस वाटर ग्रिड",
+    "type": "Telangana",
+    "category": "Water",
+    "summary": "Irrigation water supply management.",
+    "summary_te": "నీటిపారుదల నీటి సరఫరా నిర్వహణ.",
+    "summary_hi": "सिंचाई जल आपूर्ति प्रबंधन।",
+    "documents": [
+      "Land Records"
+    ],
+    "link": "https://www.telangana.gov.in/"
+  },
+  {
+    "name": "PM-JAY Beneficiary Identification",
+    "name_te": "పీఎం-జెఎవై ప్రయోజనకారి గుర్తింపు",
+    "name_hi": "पीएम-जेएवाई लाभार्थी पहचान",
+    "type": "Central",
+    "category": "Health",
+    "summary": "Identifies beneficiaries for health insurance.",
+    "summary_te": "ఆరోగ్య బీమా కోసం ప్రయోజనకారులను గుర్తిస్తుంది.",
+    "summary_hi": "स्वास्थ्य बीमा के लिए लाभार्थियों की पहचान करता है।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://pmjay.gov.in/"
+  },
+  {
+    "name": "National Rural Employment Programme",
+    "name_te": "జాతీయ గ్రామీణ ఉపాధి కార్యక్రమం",
+    "name_hi": "राष्ट्रीय ग्रामीण रोजगार कार्यक्रम",
+    "type": "Central",
+    "category": "Employment",
+    "summary": "Employment in rural construction activities.",
+    "summary_te": "గ్రామీణ నిర్మాణ కార్యకలాపాల్లో ఉపాధి.",
+    "summary_hi": "ग्रामीण निर्माण गतिविधियों में रोजगार।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://nrega.nic.in/"
+  },
+  {
+    "name": "Pradhan Mantri Jan Aushadhi Yojana",
+    "name_te": "ప్రధాన మంత్రి జన్ ఔషధి యోజన",
+    "name_hi": "प्रधानमंत्री जन औषधि योजना",
+    "type": "Central",
+    "category": "Health",
+    "summary": "Affordable medicines through government stores.",
+    "summary_te": "ప్రభుత్వ దుకాణాల ద్వారా సరసమైన ఔషధాలు.",
+    "summary_hi": "सरकारी स्टोरों के माध्यम से सस्ती दवाएं।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://janaushadhi.gov.in/"
+  },
+  {
+    "name": "PM Research Fellowship",
+    "name_te": "పీఎం గবేషణ ఫेలోషిప్",
+    "name_hi": "पीएम अनुसंधान फेलोशिप",
+    "type": "Central",
+    "category": "Education",
+    "summary": "Research fellowship for scholars.",
+    "summary_te": "విద్వాంసులకు గబేషణ ఫేలోషిప్.",
+    "summary_hi": "विद्वानों के लिए अनुसंधान फेलोशिप।",
+    "documents": [
+      "Educational Qualification"
+    ],
+    "link": "https://mhrd.gov.in/"
+  },
+  {
+    "name": "TS Paediatric Healthcare",
+    "name_te": "టీఎస్ పిడియట్రిక్ ఆరోగ్య సేవ",
+    "name_hi": "टीएस पेडियाट्रिक स्वास्थ्य सेवा",
+    "type": "Telangana",
+    "category": "Health",
+    "summary": "Specialized pediatric care for children.",
+    "summary_te": "బిడ్డలకు ప్రత్యేక పిడియట్రిక్ సంరక్షణ.",
+    "summary_hi": "बच्चों के लिए विशेष बाल चिकित्सा देखभाल।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://health.telangana.gov.in/"
+  },
+  {
+    "name": "Telangana Dalit Bandhu",
+    "name_te": "తెలంగాణ దలిత్ బంధు",
+    "name_hi": "तेलंगाना दलित बंधु",
+    "type": "Telangana",
+    "category": "Entrepreneur",
+    "summary": "Grants for Dalit entrepreneurs.",
+    "summary_te": "దలిత్ వ్యవసాయదారులకు రుణాలు.",
+    "summary_hi": "दलित उद्यमियों के लिए अनुदान।",
+    "documents": [
+      "Caste Certificate"
+    ],
+    "link": "https://www.telangana.gov.in/"
+  },
+  {
+    "name": "Sukanya Samriddhi Yojana",
+    "name_te": "సుకన్య సమృద్ధి యోజన",
+    "name_hi": "सुकन्या समृद्धि योजना",
+    "type": "Central",
+    "category": "Women",
+    "summary": "Savings scheme for girl child education and marriage.",
+    "summary_te": "బాలికల విద్య మరియు వివాహం కోసం పొదుపు పథకం.",
+    "summary_hi": "बालिकाओं की शिक्षा और विवाह के लिए बचत योजना।",
+    "documents": [
+      "Birth Certificate",
+      "Aadhaar Card"
+    ],
+    "link": "https://www.india.gov.in/sukanya-samriddhi-yojna"
+  },
+  {
+    "name": "Jal Jeevan Mission",
+    "name_te": "జల్ జీవన్ మిషన్",
+    "name_hi": "जल जीवन मिशन",
+    "type": "Central",
+    "category": "Water",
+    "summary": "Provides tap water connection to every rural household.",
+    "summary_te": "ప్రతి గ్రామీణ ఇంటికి కుళాయి నీటి కనెక్షన్ అందిస్తుంది.",
+    "summary_hi": "हर ग्रामीण घर को नल जल कनेक्शन प्रदान करता है।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://jaljeevanmission.gov.in/"
+  },
+  {
+    "name": "PM Kusum",
+    "name_te": "పీఎం కుసుమ్",
+    "name_hi": "पीएम कुसुम",
+    "type": "Central",
+    "category": "Farmers",
+    "summary": "Solar pump and solar energy scheme for farmers.",
+    "summary_te": "రైతులకు సోలార్ పంపు మరియు సోలార్ ఇంధన పథకం.",
+    "summary_hi": "किसानों के लिए सोलर पंप और सौर ऊर्जा योजना।",
+    "documents": [
+      "Land Records",
+      "Aadhaar Card"
+    ],
+    "link": "https://pmkusum.mnre.gov.in/"
+  },
+  {
+    "name": "PM Shram Yogi Maan-dhan",
+    "name_te": "పీఎం శ్రమ యోగి మాన్-ధన్",
+    "name_hi": "पीएम श्रम योगी मान-धन",
+    "type": "Central",
+    "category": "Pension",
+    "summary": "Pension scheme for unorganized workers providing ₹3000/month after age 60.",
+    "summary_te": "అసంఘటిత కార్మికులకు 60 ఏళ్ల తర్వాత నెలకు ₹3000 పెన్షన్ పథకం.",
+    "summary_hi": "असंगठित श्रमिकों के लिए 60 वर्ष बाद ₹3000/माह पेंशन योजना।",
+    "documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "link": "https://maandhan.in/"
+  },
+  {
+    "name": "Kisan Credit Card",
+    "name_te": "కిసాన్ క్రెడిట్ కార్డ్",
+    "name_hi": "किसान क्रेडिट कार्ड",
+    "type": "Central",
+    "category": "Farmers",
+    "summary": "Provides affordable credit to farmers for agricultural needs.",
+    "summary_te": "వ్యవసాయ అవసరాల కోసం రైతులకు సరసమైన రుణం అందిస్తుంది.",
+    "summary_hi": "कृषि जरूरतों के लिए किसानों को सस्ता ऋण प्रदान करता है।",
+    "documents": [
+      "Land Records",
+      "Aadhaar Card"
+    ],
+    "link": "https://www.pmkisan.gov.in/"
+  },
+  {
+    "name": "E-Shram",
+    "name_te": "ఈ-శ్రమ్",
+    "name_hi": "ई-श्रम",
+    "type": "Central",
+    "category": "Employment",
+    "summary": "National database for unorganized workers with social security benefits.",
+    "summary_te": "సామాజిక భద్రత ప్రయోజనాలతో అసంఘటిత కార్మికుల జాతీయ డేటాబేస్.",
+    "summary_hi": "सामाजिक सुरक्षा लाभों के साथ असंगठित श्रमिकों का राष्ट्रीय डेटाबेस।",
+    "documents": [
+      "Aadhaar Card",
+      "Bank Account"
+    ],
+    "link": "https://eshram.gov.in/"
+  },
+  {
+    "name": "PM Surya Ghar",
+    "name_te": "పీఎం సూర్య ఘర్",
+    "name_hi": "पीएम सूर्य घर",
+    "type": "Central",
+    "category": "Electricity",
+    "summary": "Free electricity through rooftop solar panels for households.",
+    "summary_te": "ఇళ్ళకు రూఫ్‌టాప్ సోలార్ ప్యానెల్స్ ద్వారా ఉచిత విద్యుత్.",
+    "summary_hi": "घरों के लिए रूफटॉप सोलर पैनल से मुफ्त बिजली।",
+    "documents": [
+      "Electricity Bill",
+      "Aadhaar Card"
+    ],
+    "link": "https://pmsuryaghar.gov.in/"
+  },
+  {
+    "name": "PM Kaushal Vikas Yojana",
+    "name_te": "పీఎం కౌశల్ వికాస్ యోజన",
+    "name_hi": "पीएम कौशल विकास योजना",
+    "type": "Central",
+    "category": "Youth",
+    "summary": "Skill development training and certification for youth.",
+    "summary_te": "యువతకు నైపుణ్య అభివృద్ధి శిక్షణ మరియు ధృవీకరణ.",
+    "summary_hi": "युवाओं के लिए कौशल विकास प्रशिक्षण और प्रमाणन।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://pmkvyofficial.org/"
+  },
+  {
+    "name": "Samagra Shiksha Abhiyan",
+    "name_te": "సమగ్ర శిక్షా అభియాన్",
+    "name_hi": "समग्र शिक्षा अभियान",
+    "type": "Central",
+    "category": "Education",
+    "summary": "Integrated scheme for school education from pre-school to class 12.",
+    "summary_te": "ప్రీ-స్కూల్ నుండి 12వ తరగతి వరకు పాఠశాల విద్య కోసం సమగ్ర పథకం.",
+    "summary_hi": "प्री-स्कूल से कक्षा 12 तक स्कूली शिक्षा के लिए एकीकृत योजना।",
+    "documents": [
+      "School ID"
+    ],
+    "link": "https://samagra.education.gov.in/"
+  },
+  {
+    "name": "Deendayal Antyodaya Yojana",
+    "name_te": "దీన్‌దయాళ్ అంత్యోదయ యోజన",
+    "name_hi": "दीनदयाल अंत्योदय योजना",
+    "type": "Central",
+    "category": "Livelihood",
+    "summary": "Promotes self-employment and skilled wage employment for urban and rural poor.",
+    "summary_te": "పట్టణ మరియు గ్రామీణ పేదలకు స్వయం ఉపాధి మరియు నైపుణ్య వేతన ఉపాధిని ప్రోత్సహిస్తుంది.",
+    "summary_hi": "शहरी और ग्रामीण गरीबों के लिए स्वरोजगार और कुशल वेतन रोजगार को बढ़ावा देता है।",
+    "documents": [
+      "Aadhaar Card",
+      "Income Certificate"
+    ],
+    "link": "https://aajeevika.gov.in/"
+  },
+  {
+    "name": "PM Gram Sadak Yojana",
+    "name_te": "పీఎం గ్రామ సడక్ యోజన",
+    "name_hi": "पीएम ग्राम सड़क योजना",
+    "type": "Central",
+    "category": "Urban",
+    "summary": "Provides all-weather road connectivity to rural areas.",
+    "summary_te": "గ్రామీణ ప్రాంతాలకు అన్ని వాతావరణాల్లో రోడ్డు కనెక్టివిటీ అందిస్తుంది.",
+    "summary_hi": "ग्रामीण क्षेत्रों को सभी मौसम में सड़क संपर्क प्रदान करता है।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://pmgsy.nic.in/"
+  },
+  {
+    "name": "Saubhagya Scheme",
+    "name_te": "సౌభాగ్య పథకం",
+    "name_hi": "सौभाग्य योजना",
+    "type": "Central",
+    "category": "Electricity",
+    "summary": "Free electricity connections to all households.",
+    "summary_te": "అన్ని ఇళ్లకు ఉచిత విద్యుత్ కనెక్షన్లు.",
+    "summary_hi": "सभी घरों को मुफ्त बिजली कनेक्शन।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://saubhagya.gov.in/"
+  },
+  {
+    "name": "Soil Health Card",
+    "name_te": "సాయిల్ హెల్త్ కార్డ్",
+    "name_hi": "मृदा स्वास्थ्य कार्ड",
+    "type": "Central",
+    "category": "Farmers",
+    "summary": "Provides soil testing and crop-specific fertilizer recommendations to farmers.",
+    "summary_te": "రైతులకు నేల పరీక్ష మరియు పంట-నిర్దిష్ట ఎరువుల సిఫార్సులు అందిస్తుంది.",
+    "summary_hi": "किसानों को मिट्टी परीक्षण और फसल-विशिष्ट उर्वरक सिफारिशें प्रदान करता है।",
+    "documents": [
+      "Aadhaar Card",
+      "Land Records"
+    ],
+    "link": "https://soilhealth.dac.gov.in/"
+  },
+  {
+    "name": "National Health Mission",
+    "name_te": "జాతీయ ఆరోగ్య మిషన్",
+    "name_hi": "राष्ट्रीय स्वास्थ्य मिशन",
+    "type": "Central",
+    "category": "Health",
+    "summary": "Strengthens healthcare delivery across rural and urban India.",
+    "summary_te": "గ్రామీణ మరియు పట్టణ భారతదేశంలో ఆరోగ్య సంరక్షణను బలోపేతం చేస్తుంది.",
+    "summary_hi": "ग्रामीण और शहरी भारत में स्वास्थ्य सेवा वितरण को मजबूत करता है।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://nhm.gov.in/"
+  },
+  {
+    "name": "Rashtriya Krishi Vikas Yojana",
+    "name_te": "రాష్ట్రీయ కృషి వికాస్ యోజన",
+    "name_hi": "राष्ट्रीय कृषि विकास योजना",
+    "type": "Central",
+    "category": "Farmers",
+    "summary": "Incentivizes states to increase public investment in agriculture.",
+    "summary_te": "వ్యవసాయంలో ప్రభుత్వ పెట్టుబడిని పెంచేందుకు రాష్ట్రాలను ప్రోత్సహిస్తుంది.",
+    "summary_hi": "कृषि में सार्वजनिक निवेश बढ़ाने के लिए राज्यों को प्रोत्साहित करता है।",
+    "documents": [
+      "Land Records"
+    ],
+    "link": "https://rkvy.nic.in/"
+  },
+  {
+    "name": "One Nation One Ration Card",
+    "name_te": "ఒకే దేశం ఒకే రేషన్ కార్డ్",
+    "name_hi": "एक देश एक राशन कार्ड",
+    "type": "Central",
+    "category": "Food",
+    "summary": "Enables ration card portability across states for migrant workers.",
+    "summary_te": "వలస కార్మికులకు రాష్ట్రాల మధ్య రేషన్ కార్డ్ పోర్టబిలిటీని అనుమతిస్తుంది.",
+    "summary_hi": "प्रवासी श्रमिकों के लिए राज्यों में राशन कार्ड पोर्टेबिलिटी को सक्षम करता है।",
+    "documents": [
+      "Ration Card",
+      "Aadhaar Card"
+    ],
+    "link": "https://nfsa.gov.in/"
+  },
+  {
+    "name": "PM Garib Kalyan Anna Yojana",
+    "name_te": "పీఎం గరీబ్ కళ్యాణ్ అన్నా యోజన",
+    "name_hi": "पीएम गरीब कल्याण अन्न योजना",
+    "type": "Central",
+    "category": "Food",
+    "summary": "Provides free food grains to 80 crore beneficiaries.",
+    "summary_te": "80 కోట్ల లబ్ధిదారులకు ఉచిత ఆహార ధాన్యాలు అందిస్తుంది.",
+    "summary_hi": "80 करोड़ लाभार्थियों को मुफ्त खाद्यान्न प्रदान करता है।",
+    "documents": [
+      "Ration Card"
+    ],
+    "link": "https://dfpd.gov.in/"
+  },
+  {
+    "name": "National Scholarship Portal",
+    "name_te": "జాతీయ స్కాలర్‌షిప్ పోర్టల్",
+    "name_hi": "राष्ट्रीय छात्रवृत्ति पोर्टल",
+    "type": "Central",
+    "category": "Education",
+    "summary": "One-stop portal for all government scholarships for students.",
+    "summary_te": "విద్యార్థులకు అన్ని ప్రభుత్వ స్కాలర్‌షిప్‌ల కోసం ఒకే పోర్టల్.",
+    "summary_hi": "छात्रों के लिए सभी सरकारी छात्रवृत्तियों के लिए एक पोर्टल।",
+    "documents": [
+      "Income Certificate",
+      "Aadhaar Card"
+    ],
+    "link": "https://scholarships.gov.in/"
+  },
+  {
+    "name": "IGNOAPS",
+    "name_te": "ఇందిరా గాంధీ జాతీయ వృద్ధాప్య పెన్షన్",
+    "name_hi": "इंदिरा गांधी राष्ट्रीय वृद्धावस्था पेंशन",
+    "type": "Central",
+    "category": "Pension",
+    "summary": "Monthly pension for BPL citizens above 60 years.",
+    "summary_te": "60 ఏళ్లు పైబడిన BPL పౌరులకు నెలవారీ పెన్షన్.",
+    "summary_hi": "60 वर्ष से अधिक BPL नागरिकों के लिए मासिक पेंशन।",
+    "documents": [
+      "Aadhaar Card",
+      "BPL Card"
+    ],
+    "link": "https://nsap.nic.in/"
+  },
+  {
+    "name": "National Livestock Mission",
+    "name_te": "జాతీయ పశుసంవర్ధక మిషన్",
+    "name_hi": "राष्ट्रीय पशुधन मिशन",
+    "type": "Central",
+    "category": "Farmers",
+    "summary": "Sustainable development of livestock sector.",
+    "summary_te": "పశుసంపద రంగ సుస్థిర అభివృద్ధి.",
+    "summary_hi": "पशुधन क्षेत्र का सतत विकास।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://dahd.nic.in/"
+  },
+  {
+    "name": "Mahalakshmi Scheme",
+    "name_te": "మహాలక్ష్మి పథకం",
+    "name_hi": "महालक्ष्मी योजना",
+    "type": "Telangana",
+    "category": "Women",
+    "summary": "Free bus travel for women and LPG cylinders at ₹500.",
+    "summary_te": "మహిళలకు ఉచిత బస్ ప్రయాణం మరియు ₹500కు LPG సిలిండర్లు.",
+    "summary_hi": "महिलाओं के लिए मुफ्त बस यात्रा और ₹500 में एलपीजी सिलेंडर।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://www.telangana.gov.in/"
+  },
+  {
+    "name": "Rajiv Arogyasri",
+    "name_te": "రాజీవ్ ఆరోగ్యశ్రీ",
+    "name_hi": "राजीव आरोग्यश्री",
+    "type": "Telangana",
+    "category": "Health",
+    "summary": "Free healthcare coverage up to ₹5 lakh for BPL families.",
+    "summary_te": "BPL కుటుంబాలకు ₹5 లక్షల వరకు ఉచిత ఆరోగ్య సంరక్షణ.",
+    "summary_hi": "BPL परिवारों के लिए ₹5 लाख तक मुफ्त स्वास्थ्य कवरेज।",
+    "documents": [
+      "White Ration Card",
+      "Aadhaar Card"
+    ],
+    "link": "https://arogyasri.telangana.gov.in/"
+  },
+  {
+    "name": "Kanti Velugu",
+    "name_te": "కంటి వెలుగు",
+    "name_hi": "कांति वेलुगु",
+    "type": "Telangana",
+    "category": "Health",
+    "summary": "Universal eye screening and free spectacles/surgeries.",
+    "summary_te": "సార్వత్రిక కంటి పరీక్ష మరియు ఉచిత కళ్ళద్దాలు/శస్త్రచికిత్సలు.",
+    "summary_hi": "सार्वभौमिक नेत्र जांच और मुफ्त चश्मा/सर्जरी।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://www.telangana.gov.in/"
+  },
+  {
+    "name": "KG to PG Free Education",
+    "name_te": "KG నుండి PG ఉచిత విద్య",
+    "name_hi": "KG से PG मुफ्त शिक्षा",
+    "type": "Telangana",
+    "category": "Education",
+    "summary": "Free education from kindergarten to post-graduation in government institutions.",
+    "summary_te": "ప్రభుత్వ సంస్థల్లో కిండర్‌గార్టెన్ నుండి పోస్ట్-గ్రాడ్యుయేషన్ వరకు ఉచిత విద్య.",
+    "summary_hi": "सरकारी संस्थानों में किंडरगार्टन से पोस्ट-ग्रेजुएशन तक मुफ्त शिक्षा।",
+    "documents": [
+      "School ID",
+      "Income Certificate"
+    ],
+    "link": "https://www.telangana.gov.in/"
+  },
+  {
+    "name": "Bathukamma Sarees",
+    "name_te": "బతుకమ్మ చీరలు",
+    "name_hi": "बथुकम्मा साड़ी",
+    "type": "Telangana",
+    "category": "Women",
+    "summary": "Free sarees distributed to women during Bathukamma festival.",
+    "summary_te": "బతుకమ్మ పండుగ సందర్భంగా మహిళలకు ఉచిత చీరలు పంపిణీ.",
+    "summary_hi": "बथुकम्मा त्योहार पर महिलाओं को मुफ्त साड़ी वितरण।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://www.telangana.gov.in/"
+  },
+  {
+    "name": "Kaleshwaram Project",
+    "name_te": "కాళేశ్వరం ప్రాజెక్ట్",
+    "name_hi": "कालेश्वरम परियोजना",
+    "type": "Telangana",
+    "category": "Farmers",
+    "summary": "Major lift irrigation project providing water for agriculture.",
+    "summary_te": "వ్యవసాయానికి నీరు అందించే ప్రధాన ఎత్తిపోతల ప్రాజెక్ట్.",
+    "summary_hi": "कृषि के लिए पानी प्रदान करने वाली प्रमुख लिफ्ट सिंचाई परियोजना।",
+    "documents": [
+      "Land Records"
+    ],
+    "link": "https://www.telangana.gov.in/"
+  },
+  {
+    "name": "TS iPASS",
+    "name_te": "టీఎస్ ఐపాస్",
+    "name_hi": "टीएस आईपास",
+    "type": "Telangana",
+    "category": "Business",
+    "summary": "Industrial single-window clearance for setting up industries in 15 days.",
+    "summary_te": "15 రోజుల్లో పరిశ్రమలు ఏర్పాటుకు పారిశ్రామిక సింగిల్ విండో క్లియరెన్స్.",
+    "summary_hi": "15 दिनों में उद्योग स्थापना के लिए औद्योगिक सिंगल विंडो क्लीयरेंस।",
+    "documents": [
+      "Business Registration"
+    ],
+    "link": "https://ipass.telangana.gov.in/"
+  },
+  {
+    "name": "TASK",
+    "name_te": "టాస్క్",
+    "name_hi": "टास्क",
+    "type": "Telangana",
+    "category": "Youth",
+    "summary": "Telangana Academy for Skill and Knowledge - free skill training for youth.",
+    "summary_te": "తెలంగాణ అకాడమీ ఫర్ స్కిల్ అండ్ నాలెడ్జ్ - యువతకు ఉచిత నైపుణ్య శిక్షణ.",
+    "summary_hi": "तेलंगाना एकेडमी फॉर स्किल एंड नॉलेज - युवाओं के लिए मुफ्त कौशल प्रशिक्षण।",
+    "documents": [
+      "Aadhaar Card"
+    ],
+    "link": "https://task.telangana.gov.in/"
+  },
+  {
+    "name": "TS Sheep Distribution",
+    "name_te": "టీఎస్ గొర్రెల పంపిణీ",
+    "name_hi": "टीएस भेड़ वितरण",
+    "type": "Telangana",
+    "category": "Livelihood",
+    "summary": "Free distribution of sheep units to eligible shepherds.",
+    "summary_te": "అర్హులైన గొల్లలకు గొర్రెల యూనిట్ల ఉచిత పంపిణీ.",
+    "summary_hi": "पात्र चरवाहों को भेड़ इकाइयों का मुफ्त वितरण।",
+    "documents": [
+      "Caste Certificate",
+      "Aadhaar Card"
+    ],
+    "link": "https://www.telangana.gov.in/"
+  },
+  {
+    "name": "TS BC Study Circles",
+    "name_te": "టీఎస్ BC స్టడీ సర్కిల్స్",
+    "name_hi": "टीएस बीसी स्टडी सर्कल",
+    "type": "Telangana",
+    "category": "Education",
+    "summary": "Free coaching for competitive exams for BC community students.",
+    "summary_te": "BC సమాజ విద్యార్థులకు పోటీ పరీక్షలకు ఉచిత కోచింగ్.",
+    "summary_hi": "बीसी समुदाय के छात्रों के लिए प्रतियोगी परीक्षाओं की मुफ्त कोचिंग।",
+    "documents": [
+      "Caste Certificate",
+      "Income Certificate"
+    ],
+    "link": "https://tsbcstudycircles.cgg.gov.in/"
+  },
+  {
+    "name": "TS Minorities Overseas Scholarship",
+    "name_te": "టీఎస్ మైనారిటీల విదేశీ స్కాలర్‌షిప్",
+    "name_hi": "टीएस अल्पसंख्यक विदेशी छात्रवृत्ति",
+    "type": "Telangana",
+    "category": "Education",
+    "summary": "Scholarships for minority students to study abroad.",
+    "summary_te": "విదేశాల్లో చదువుకోవడానికి మైనారిటీ విద్యార్థులకు స్కాలర్‌షిప్‌లు.",
+    "summary_hi": "विदेश में पढ़ने के लिए अल्पसंख्यक छात्रों को छात्रवृत्ति।",
+    "documents": [
+      "Income Certificate",
+      "Minority Certificate"
+    ],
+    "link": "https://www.telangana.gov.in/"
+  },
+  {
+    "name": "TS SC Corporation",
+    "name_te": "టీఎస్ SC కార్పొరేషన్",
+    "name_hi": "टीएस एससी कॉर्पोरेशन",
+    "type": "Telangana",
+    "category": "Entrepreneur",
+    "summary": "Loans and subsidies for SC community members for self-employment.",
+    "summary_te": "SC సమాజ సభ్యులకు స్వయం ఉపాధి కోసం రుణాలు మరియు సబ్సిడీలు.",
+    "summary_hi": "एससी समुदाय के सदस्यों के लिए स्वरोजगार हेतु ऋण और सब्सिडी।",
+    "documents": [
+      "Caste Certificate",
+      "Aadhaar Card"
+    ],
+    "link": "https://www.telangana.gov.in/"
+  },
+  {
+    "name": "TS Weavers Pension",
+    "name_te": "టీఎస్ నేతన్నల పెన్షన్",
+    "name_hi": "टीएस बुनकर पेंशन",
+    "type": "Telangana",
+    "category": "Pension",
+    "summary": "Monthly pension for registered handloom weavers.",
+    "summary_te": "రిజిస్టర్డ్ చేనేత నేతగాళ్లకు నెలవారీ పెన్షన్.",
+    "summary_hi": "पंजीकृत हथकरघा बुनकरों के लिए मासिक पेंशन।",
+    "documents": [
+      "Weaver ID",
+      "Aadhaar Card"
+    ],
+    "link": "https://www.telangana.gov.in/"
+  },
+  {
+    "name": "TS Single Women Pension",
+    "name_te": "టీఎస్ ఒంటరి మహిళల పెన్షన్",
+    "name_hi": "टीएस एकल महिला पेंशन",
+    "type": "Telangana",
+    "category": "Pension",
+    "summary": "Monthly pension for single/widowed women.",
+    "summary_te": "ఒంటరి/విధవ మహిళలకు నెలవారీ పెన్షన్.",
+    "summary_hi": "एकल/विधवा महिलाओं के लिए मासिक पेंशन।",
+    "documents": [
+      "Aadhaar Card",
+      "Death Certificate"
+    ],
+    "link": "https://www.telangana.gov.in/"
+  },
+  {
+    "name": "TS Disabled Pension",
+    "name_te": "టీఎస్ వికలాంగుల పెన్షన్",
+    "name_hi": "टीएस विकलांग पेंशन",
+    "type": "Telangana",
+    "category": "Pension",
+    "summary": "Monthly pension for persons with disabilities.",
+    "summary_te": "వికలాంగులకు నెలవారీ పెన్షన్.",
+    "summary_hi": "विकलांग व्यक्तियों के लिए मासिक पेंशन।",
+    "documents": [
+      "Disability Certificate",
+      "Aadhaar Card"
+    ],
+    "link": "https://www.telangana.gov.in/"
   }
 ]

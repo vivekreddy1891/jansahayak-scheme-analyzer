@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JanSahayak — Recommended Schemes</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .results-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .results-header h1 { margin-bottom: 0; }
+    .back-btn {
+      width: auto !important;
+      padding: 10px 24px !important;
+      font-size: 14px !important;
+      background: linear-gradient(135deg, #667eea, #764ba2) !important;
+      border-radius: 12px;
+      text-decoration: none;
+      color: #fff;
+      display: inline-block;
+    }
+    .results-count {
+      text-align: center;
+      color: #a0a0c0;
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+    .scheme-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    @media (max-width: 700px) {
+      .scheme-grid { grid-template-columns: 1fr; }
+    }
+    .filter-bar {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+    .filter-bar input, .filter-bar select {
+      flex: 1;
+      min-width: 150px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container" style="max-width: 1100px;">
+    <div class="results-header">
+      <h1>🏛️ JanSahayak</h1>
+      <a href="index.html" class="back-btn" id="backBtn">← Back</a>
+    </div>
+    <p id="subtitle" style="text-align:center; color:#9090b0; font-size:14px; margin-bottom:14px;">Recommended Schemes</p>
+    
+    <div class="filter-bar">
+      <input type="text" id="searchBox" placeholder="🔍 Search schemes...">
+      <select id="filterType">
+        <option value="">All Types</option>
+        <option value="Central">Central</option>
+        <option value="Telangana">Telangana</option>
+      </select>
+      <select id="filterCategory">
+        <option value="">All Categories</option>
+      </select>
+    </div>
+
+    <p class="results-count" id="countText"></p>
+    <div class="scheme-grid" id="schemeGrid"></div>
+  </div>
+  <script src="results.js"></script>
+</body>
+</html>
